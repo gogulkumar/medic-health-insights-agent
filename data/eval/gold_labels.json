@@ -1,0 +1,191 @@
+[
+  {
+    "case_id": "case_001",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_001_note_1",
+      "case_001_note_2",
+      "case_001_note_3",
+      "case_001_note_4"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_002",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_002_note_1",
+      "case_002_note_2",
+      "case_002_note_3"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_003",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_003_note_1",
+      "case_003_note_2",
+      "case_003_note_3",
+      "case_003_note_4"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_004",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_004_note_1",
+      "case_004_note_2",
+      "case_004_note_3",
+      "case_004_note_4",
+      "case_004_note_5"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_005",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_005_note_1",
+      "case_005_note_2",
+      "case_005_note_3"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_006",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_006_note_1",
+      "case_006_note_2",
+      "case_006_note_3"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_007",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_007_note_1",
+      "case_007_note_2",
+      "case_007_note_3",
+      "case_007_note_4",
+      "case_007_note_5"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_008",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_008_note_1",
+      "case_008_note_2",
+      "case_008_note_3"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_009",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_009_note_1",
+      "case_009_note_2",
+      "case_009_note_3",
+      "case_009_note_4"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  },
+  {
+    "case_id": "case_010",
+    "status": "needs_human_labeling",
+    "source_note_ids": [
+      "case_010_note_1",
+      "case_010_note_2",
+      "case_010_note_3",
+      "case_010_note_4",
+      "case_010_note_5"
+    ],
+    "gold_sbar": {
+      "situation": "",
+      "background": "",
+      "assessment": "",
+      "recommendation": "",
+      "pending_items_section": ""
+    },
+    "gold_pending_items": [],
+    "notes": "TODO(human-decision): Hand-label this synthesized hospitalization for evaluation."
+  }
+]

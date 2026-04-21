@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medic-health-insights-agent"
+version = "0.1.0"
+description = "MEDIC: Multi-agent EHR Discharge Intelligence Compiler"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.51.0",
+    "bert-score>=0.3.13",
+    "datasets>=2.18.0",
+    "langchain-anthropic>=0.2.0",
+    "langgraph>=0.2.0",
+    "pandas>=2.2.2",
+    "pydantic>=2.7.0",
+    "pyarrow>=16.1.0",
+    "python-dotenv>=1.0.1",
+    "rouge-score>=0.1.2",
+    "spacy>=3.7.4",
+    "streamlit>=1.32.0",
+    "torch>=2.2.0",
+    "transformers>=4.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy>=1.10.0",
+    "pytest>=8.2.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.4.0",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["medic*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_configs = true
+disallow_any_generics = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = ["pandas", "datasets"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["medic.models.bert_loader"]
+ignore_errors = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

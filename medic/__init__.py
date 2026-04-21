@@ -1,0 +1,2 @@
+"""MEDIC package."""
+

@@ -1,0 +1,2 @@
+"""Pipeline wiring for MEDIC."""
+
